@@ -6,8 +6,8 @@ Channels in source (TR): 443
 Selected streams in output: 333
 M3U syntax errors: 0
 
-ffprobe passed: 264
-ffprobe failed: 69
+ffprobe passed: 259
+ffprobe failed: 74
 
 001 [NL] OK | 1AlmereTV | https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8 | hls
 002 [NL] OK | 1Twente TV | https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8 | hls
@@ -168,7 +168,7 @@ ffprobe failed: 69
 157 [NL] OK | WOS | https://ms2.mx-cd.net/dtv-11/99-660295/WOS.smil/playlist.m3u8 | hls
 158 [NL] FAIL | XON | https://ms7.mx-cd.net/tv/113-474263/EdeTV.smil/playlist.m3u8 | https://ms7.mx-cd.net/tv/113-474263/EdeTV.smil/playlist.m3u8: Server returned 404 Not Found
 159 [NL] FAIL | ZFM Zoetermeer TV | https://zfmzoetermeer.nl/live/master.m3u8 | https://zfmzoetermeer.nl/live/master.m3u8: Server returned 404 Not Found
-160 [NL] OK | Ziggo Sport | http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8 | hls
+160 [NL] FAIL | Ziggo Sport | http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8 | http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8: Invalid data found when processing input
 161 [NL] OK | Ziggo Sport 2 | http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_2/index.m3u8 | hls
 162 [NL] OK | Ziggo Sport 3 | http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_3/index.m3u8 | hls
 163 [NL] OK | Ziggo Sport 4 | http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_4/index.m3u8 | hls
@@ -182,7 +182,7 @@ ffprobe failed: 69
 171 [TR] OK | A News | https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8 | hls
 172 [TR] OK | A Para | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8 | hls
 173 [TR] FAIL | A Spor | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8 | Command '['ffprobe', '-v', 'error', '-rw_timeout', '10000000', '-user_agent', 'Mozilla/5.0', '-show_entries', 'format=format_name', '-of', 'default=nw=1:nk=1', 'https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8']' timed out after 15 seconds
-174 [TR] FAIL | A2TV | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8 | Command '['ffprobe', '-v', 'error', '-rw_timeout', '10000000', '-user_agent', 'Mozilla/5.0', '-show_entries', 'format=format_name', '-of', 'default=nw=1:nk=1', 'https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8']' timed out after 15 seconds
+174 [TR] OK | A2TV | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8 | hls
 175 [TR] OK | Afroturk TV | https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8 | hls
 176 [TR] OK | Agro TV | https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8 | hls
 177 [TR] OK | Aksu TV | https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8 | hls
@@ -193,7 +193,7 @@ ffprobe failed: 69
 182 [TR] OK | Anadolu Net TV | https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8 | hls
 183 [TR] OK | Aras TV | http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8 | hls
 184 [TR] OK | AS TV | https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8 | hls
-185 [TR] FAIL | ATV | http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8 | http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8: Connection timed out
+185 [TR] OK | ATV | http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8 | hls
 186 [TR] OK | ATV Alanya | https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8 | hls
 187 [TR] FAIL | beIN Sports 1 Turk | http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8 | http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8: Server returned 403 Forbidden (access denied)
 188 [TR] FAIL | beIN Sports 2 Turk | http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8 | http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8: Server returned 403 Forbidden (access denied)
@@ -226,7 +226,7 @@ ffprobe failed: 69
 215 [TR] OK | ERTV | https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8 | hls
 216 [TR] OK | ES TV | https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8 | hls
 217 [TR] OK | ETV Kayseri | https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8 | hls
-218 [TR] OK | ETV Manisa | https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8 | hls
+218 [TR] FAIL | ETV Manisa | https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8 | https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8: Server returned 404 Not Found
 219 [TR] OK | Euro D | https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8 | hls
 220 [TR] FAIL | EuroStar | https://parsa-tv.ya267961.workers.dev/Euro-Star | https://parsa-tv.ya267961.workers.dev/Euro-Star: Server returned 5XX Server Error reply
 221 [TR] OK | FB TV | http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8 | hls
@@ -281,7 +281,7 @@ ffprobe failed: 69
 270 [TR] OK | Number 1 Ask | https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8 | hls
 271 [TR] OK | Number 1 Damar | https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8 | hls
 272 [TR] OK | Number 1 Dance | https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8 | hls
-273 [TR] OK | Number 1 TV | https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8 | hls
+273 [TR] FAIL | Number 1 TV | https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8 | Command '['ffprobe', '-v', 'error', '-rw_timeout', '10000000', '-user_agent', 'Mozilla/5.0', '-show_entries', 'format=format_name', '-of', 'default=nw=1:nk=1', 'https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8']' timed out after 15 seconds
 274 [TR] OK | OBB TV | https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8 | hls
 275 [TR] OK | OlayTurk TV | https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8 | hls
 276 [TR] OK | On4 TV | https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8 | hls
@@ -294,9 +294,9 @@ ffprobe failed: 69
 283 [TR] OK | PowerTurk Taptaze | https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8 | hls
 284 [TR] OK | PowerTurk TV | https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8 | hls
 285 [TR] OK | Saban TV | https://radyotelekomtv.com/player/m3u8/f602c115ad39b05b388785cd07bb0027/f602c115ad39b05b388785cd07bb0027.m3u8 | hls
-286 [TR] OK | Semerkand TV | https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8 | hls
+286 [TR] FAIL | Semerkand TV | https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8 | https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8: Server returned 404 Not Found
 287 [TR] OK | Sercem TV | https://canli.sercemtv.com.tr/hls/0/stream.m3u8 | hls
-288 [TR] OK | Show Turk | https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8 | hls
+288 [TR] FAIL | Show Turk | https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8 | Command '['ffprobe', '-v', 'error', '-rw_timeout', '10000000', '-user_agent', 'Mozilla/5.0', '-show_entries', 'format=format_name', '-of', 'default=nw=1:nk=1', 'https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8']' timed out after 15 seconds
 289 [TR] OK | Show TV | https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8 | hls
 290 [TR] OK | Sozcu TV | https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8 | hls
 291 [TR] OK | Spacetoon Turkey | https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8 | hls
@@ -314,19 +314,19 @@ ffprobe failed: 69
 303 [TR] OK | Ton TV | https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8 | hls
 304 [TR] OK | Trabzon Buyuksehir Belediyesi TV | https://tv191.radyotelekom.com.tr:3612/stream/play.m3u8 | hls
 305 [TR] OK | TRT 1 | https://tv-trt1.medya.trt.com.tr/master.m3u8 | hls
-306 [TR] OK | TRT 2 | https://tv-trt2.medya.trt.com.tr/master.m3u8 | hls
+306 [TR] FAIL | TRT 2 | https://tv-trt2.medya.trt.com.tr/master.m3u8 | https://tv-trt2.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)
 307 [TR] OK | TRT Arabi | https://tv-trtarabi.medya.trt.com.tr/master.m3u8 | hls
 308 [TR] OK | TRT Avaz | https://tv-trtavaz.medya.trt.com.tr/master.m3u8 | hls
 309 [TR] FAIL | TRT Belgesel | https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8 | https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)
-310 [TR] FAIL | TRT Cocuk | https://tv-trtcocuk.medya.trt.com.tr/master.m3u8 | https://tv-trtcocuk.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)
+310 [TR] OK | TRT Cocuk | https://tv-trtcocuk.medya.trt.com.tr/master.m3u8 | hls
 311 [TR] OK | TRT Diyanet Cocuk | https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8 | hls
 312 [TR] OK | TRT EBA | https://tv-e-okul01.medya.trt.com.tr/master.m3u8 | hls
-313 [TR] OK | TRT Genc | https://tv-trtgenc.medya.trt.com.tr/master.m3u8 | hls
+313 [TR] FAIL | TRT Genc | https://tv-trtgenc.medya.trt.com.tr/master.m3u8 | https://tv-trtgenc.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)
 314 [TR] OK | TRT Haber | https://tv-trthaber.medya.trt.com.tr/master.m3u8 | hls
 315 [TR] OK | TRT Kurdi | https://tv-trtkurdi.medya.trt.com.tr/master.m3u8 | hls
 316 [TR] OK | TRT Muzik | https://tv-trtmuzik.medya.trt.com.tr/master.m3u8 | hls
 317 [TR] FAIL | TRT Spor | https://tv-trtspor1.medya.trt.com.tr/master.m3u8 | https://tv-trtspor1.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)
-318 [TR] OK | TRT Spor Yildiz | https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor | hls
+318 [TR] FAIL | TRT Spor Yildiz | https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor | Command '['ffprobe', '-v', 'error', '-rw_timeout', '10000000', '-user_agent', 'Mozilla/5.0', '-show_entries', 'format=format_name', '-of', 'default=nw=1:nk=1', 'https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor']' timed out after 15 seconds
 319 [TR] OK | TRT Turk | https://tv-trtturk.medya.trt.com.tr/master.m3u8 | hls
 320 [TR] OK | TRT World | https://tv-trtworld.medya.trt.com.tr/master.m3u8 | hls
 321 [TR] OK | TurkHaber TV | https://edge.taksimbilisim.com/turkhaber/bant1/playlist.m3u8 | hls
