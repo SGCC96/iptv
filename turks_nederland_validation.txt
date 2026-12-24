@@ -6,8 +6,8 @@ Channels in source (TR): 443
 Selected streams in output: 332
 M3U syntax errors: 0
 
-ffprobe passed: 265
-ffprobe failed: 67
+ffprobe passed: 264
+ffprobe failed: 68
 
 001 [NL] OK | 1AlmereTV | https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8 | hls
 002 [NL] OK | 1Twente TV | https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8 | hls
@@ -24,7 +24,7 @@ ffprobe failed: 67
 013 [NL] FAIL | Canal+ Action Europe | http://151.80.18.177:86/Canal+_Family_HD/index.m3u8 | http://151.80.18.177:86/Canal+_Family_HD/index.m3u8: Connection timed out
 014 [NL] OK | Dance Television | https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8 | hls
 015 [NL] FAIL | Deep House District | https://eu-nl-012.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8 | https://eu-nl-012.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8: Connection timed out
-016 [NL] FAIL | Den Haag TV | http://wowza5.video-streams.nl:1935/denhaag/denhaag/playlist.m3u8 | http://wowza5.video-streams.nl:1935/denhaag/denhaag/playlist.m3u8: No route to host
+016 [NL] FAIL | Den Haag TV | http://wowza5.video-streams.nl:1935/denhaag/denhaag/playlist.m3u8 | http://wowza5.video-streams.nl:1935/denhaag/denhaag/playlist.m3u8: Connection timed out
 017 [NL] OK | Dit is Helmond | http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8 | hls
 018 [NL] OK | DocuBox | https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8 | hls
 019 [NL] OK | DTV Den Bosch | https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live | hls
@@ -64,7 +64,7 @@ ffprobe failed: 67
 053 [NL] FAIL | ML5 TV | https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8 | https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8: Server returned 404 Not Found
 054 [NL] FAIL | National Geographic | http://46.32.176.50/NationalGeographicHD/index.m3u8 | http://46.32.176.50/NationalGeographicHD/index.m3u8: Connection timed out
 055 [NL] OK | NH | https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live | hls
-056 [NL] FAIL | Nickelodeon | https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071 | https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071: Server returned 403 Forbidden (access denied)
+056 [NL] FAIL | Nickelodeon | https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071 | https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071: Connection timed out
 057 [NL] OK | NOOS TV | https://ms2.mx-cd.net/tv/276-2860564/Omroep_NOOS.smil/playlist.m3u8 | hls
 058 [NL] FAIL | NPO 1 | https://bpm.tv.delta.nl/hls/combined/1/mobile.m3u8 | https://bpm.tv.delta.nl/hls/combined/1/mobile.m3u8: Server returned 404 Not Found
 059 [NL] FAIL | NPO 2 | https://bpm.tv.delta.nl/hls/combined/2/mobile.m3u8 | https://bpm.tv.delta.nl/hls/combined/2/mobile.m3u8: Server returned 404 Not Found
@@ -123,7 +123,7 @@ ffprobe failed: 67
 112 [NL] OK | RTV Noord Extra | https://media.rtvnoord.nl/live/rtvnoord/extra/index.m3u8 | hls
 113 [NL] OK | RTV Noordoost Friesland | https://593aed234297b.streamlock.net/rtvnof2/live/playlist.m3u8 | hls
 114 [NL] OK | RTV Oost | https://d34cg2bnc08ruf.cloudfront.net/live/rtvoost/tv/index.m3u8 | hls
-115 [NL] FAIL | RTV Parkstad | https://live.streamteam.eu:8443/parkstad/parkstad/tv/playlist.m3u8 | https://live.streamteam.eu:8443/parkstad/parkstad/tv/playlist.m3u8: Connection timed out
+115 [NL] FAIL | RTV Parkstad | https://live.streamteam.eu:8443/parkstad/parkstad/tv/playlist.m3u8 | https://live.streamteam.eu:8443/parkstad/parkstad/tv/playlist.m3u8: Connection refused
 116 [NL] OK | RTV Purmerend | https://ms2.mx-cd.net/dtv-10/268-2641474/RTV_Purmerend_TV.smil/playlist.m3u8 | hls
 117 [NL] OK | RTV Rijnmond | https://dcur8bjarl5c2.cloudfront.net/live/rijnmond/tv/index.m3u8 | hls
 118 [NL] FAIL | RTV Rijnstreek TV | https://ms7.mx-cd.net/tv/290-3222276/RTV_Rijnstreek.smil/playlist.m3u8 | https://ms7.mx-cd.net/tv/290-3222276/RTV_Rijnstreek.smil/playlist.m3u8: Server returned 404 Not Found
@@ -136,11 +136,11 @@ ffprobe failed: 67
 125 [NL] FAIL | Salto 4 | https://salto-streams.nl/hls/sotv2.m3u8 | https://salto-streams.nl/hls/sotv2.m3u8: Connection timed out
 126 [NL] FAIL | Salto ADE | https://live.salto.nl/hls/at5.m3u8 | https://live.salto.nl/hls/at5.m3u8: Server returned 5XX Server Error reply
 127 [NL] FAIL | Salto Brasa Music | https://salto-streams.nl/hls/sotv1.m3u8 | https://salto-streams.nl/hls/sotv1.m3u8: Connection timed out
-128 [NL] OK | SBS6 Classics | https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8 | hls
+128 [NL] FAIL | SBS6 Classics | https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8 | https://sbs6classic.prd1.talpatvcdn.nl/v1/master/8ada1ed2ae3b9c3db6fc5e604cfa78fc7d2d745e/sbs6classic_ssai/fea54560ba684701a2143f33a9cf4489/index.m3u8: Server returned 403 Forbidden (access denied)
 129 [NL] OK | Schie TV | https://d2n2i1jp4j20kw.cloudfront.net/nlpo/clr-nlpo/schietv/index.m3u8 | hls
 130 [NL] FAIL | Siris TV | https://cdn.streammy.events/siris/playout/playlist.m3u8 | https://cdn.streammy.events/siris/playout/playlist.m3u8: Server returned 403 Forbidden (access denied)
 131 [NL] OK | Sleutelstad TV | https://video-eu1.streamerr.co/hls/s7fdeb27a49/live.m3u8 | hls
-132 [NL] FAIL | SOL2 | https://live.streamteam.eu:8443/sol2playout/sol2/live/playlist.m3u8 | https://live.streamteam.eu:8443/sol2playout/sol2/live/playlist.m3u8: Connection timed out
+132 [NL] FAIL | SOL2 | https://live.streamteam.eu:8443/sol2playout/sol2/live/playlist.m3u8 | https://live.streamteam.eu:8443/sol2playout/sol2/live/playlist.m3u8: Connection refused
 133 [NL] OK | SRC TV | http://highvolume155.streampartner.nl/adminsrc/adminsrc/playlist.m3u8 | hls
 134 [NL] OK | Streekstad Central | https://videostreams.streekstadcentraal.nl/hls/streekstad_alkmaar/streekstad_alkmaar.m3u8 | hls
 135 [NL] OK | StreekTV | http://cdn22.streampartner.nl/streektv/streektv/playlist.m3u8 | hls
@@ -180,7 +180,7 @@ ffprobe failed: 67
 169 [TR] OK | A Haber | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8 | hls
 170 [TR] OK | A News | https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8 | hls
 171 [TR] OK | A Para | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8 | hls
-172 [TR] OK | A Spor | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8 | hls
+172 [TR] FAIL | A Spor | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8 | Command '['ffprobe', '-v', 'error', '-rw_timeout', '10000000', '-user_agent', 'Mozilla/5.0', '-show_entries', 'format=format_name', '-of', 'default=nw=1:nk=1', 'https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8']' timed out after 15 seconds
 173 [TR] OK | A2TV | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8 | hls
 174 [TR] OK | Afroturk TV | https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8 | hls
 175 [TR] OK | Agro TV | https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8 | hls
@@ -190,9 +190,9 @@ ffprobe failed: 67
 179 [TR] OK | Almahriah TV | https://starmenajo.com/hls/almahriah/index.m3u8 | hls
 180 [TR] OK | Altas TV | https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8 | hls
 181 [TR] OK | Anadolu Net TV | https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8 | hls
-182 [TR] FAIL | Aras TV | http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8 | http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8: Server returned 404 Not Found
+182 [TR] OK | Aras TV | http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8 | hls
 183 [TR] OK | AS TV | https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8 | hls
-184 [TR] OK | ATV | http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8 | hls
+184 [TR] FAIL | ATV | http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8 | http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8: Connection timed out
 185 [TR] OK | ATV Alanya | https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8 | hls
 186 [TR] FAIL | beIN Sports 1 Turk | http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8 | http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8: Invalid data found when processing input
 187 [TR] FAIL | beIN Sports 2 Turk | http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8 | http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8: Invalid data found when processing input
@@ -225,7 +225,7 @@ ffprobe failed: 67
 214 [TR] OK | ERTV | https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8 | hls
 215 [TR] OK | ES TV | https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8 | hls
 216 [TR] OK | ETV Kayseri | https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8 | hls
-217 [TR] FAIL | ETV Manisa | https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8 | https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8: Server returned 404 Not Found
+217 [TR] OK | ETV Manisa | https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8 | hls
 218 [TR] OK | Euro D | https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8 | hls
 219 [TR] FAIL | EuroStar | https://parsa-tv.ya267961.workers.dev/Euro-Star | https://parsa-tv.ya267961.workers.dev/Euro-Star: Server returned 5XX Server Error reply
 220 [TR] OK | FB TV | http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8 | hls
@@ -234,7 +234,7 @@ ffprobe failed: 67
 223 [TR] OK | Fortuna TV | https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8 | hls
 224 [TR] FAIL | FX | https://saran-live.ercdn.net/fx/index.m3u8 | https://saran-live.ercdn.net/fx/index.m3u8: Server returned 401 Unauthorized (authorization failed)
 225 [TR] OK | Grand Cinema | https://gcinemahls.wns.live/hls/stream.m3u8 | hls
-226 [TR] OK | Guneydogu TV | https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8 | hls
+226 [TR] FAIL | Guneydogu TV | https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8 | https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8: Server returned 404 Not Found
 227 [TR] OK | Haber Global | https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8 | hls
 228 [TR] OK | Haber61 TV | https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8 | hls
 229 [TR] OK | Haberturk TV | https://tv.ensonhaber.com/haberturk/haberturk.m3u8 | hls
@@ -296,7 +296,7 @@ ffprobe failed: 67
 285 [TR] FAIL | Semerkand TV | https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8 | https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8: Server returned 404 Not Found
 286 [TR] OK | Sercem TV | https://canli.sercemtv.com.tr/hls/0/stream.m3u8 | hls
 287 [TR] OK | Show Turk | https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8 | hls
-288 [TR] OK | Show TV | https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8 | hls
+288 [TR] FAIL | Show TV | https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8 | https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8: Connection timed out
 289 [TR] OK | Sozcu TV | https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8 | hls
 290 [TR] OK | Spacetoon Turkey | https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8 | hls
 291 [TR] OK | Star TV | https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5 | hls
@@ -317,10 +317,10 @@ ffprobe failed: 67
 306 [TR] OK | TRT Arabi | https://tv-trtarabi.medya.trt.com.tr/master.m3u8 | hls
 307 [TR] OK | TRT Avaz | https://tv-trtavaz.medya.trt.com.tr/master.m3u8 | hls
 308 [TR] FAIL | TRT Belgesel | https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8 | https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)
-309 [TR] FAIL | TRT Cocuk | https://tv-trtcocuk.medya.trt.com.tr/master.m3u8 | https://tv-trtcocuk.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)
+309 [TR] OK | TRT Cocuk | https://tv-trtcocuk.medya.trt.com.tr/master.m3u8 | hls
 310 [TR] OK | TRT Diyanet Cocuk | https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8 | hls
 311 [TR] OK | TRT EBA | https://tv-e-okul01.medya.trt.com.tr/master.m3u8 | hls
-312 [TR] FAIL | TRT Genc | https://tv-trtgenc.medya.trt.com.tr/master.m3u8 | https://tv-trtgenc.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)
+312 [TR] OK | TRT Genc | https://tv-trtgenc.medya.trt.com.tr/master.m3u8 | hls
 313 [TR] OK | TRT Haber | https://tv-trthaber.medya.trt.com.tr/master.m3u8 | hls
 314 [TR] OK | TRT Kurdi | https://tv-trtkurdi.medya.trt.com.tr/master.m3u8 | hls
 315 [TR] OK | TRT Muzik | https://tv-trtmuzik.medya.trt.com.tr/master.m3u8 | hls
